@@ -1,0 +1,5 @@
+D:\Documenti\BLOG\SpaghettiDBA\SQLConference2014\demo\CLRCountToTen\CLRCountToTen\bin\Debug\CLRCountToTen.dacpac
+D:\Documenti\BLOG\SpaghettiDBA\SQLConference2014\demo\CLRCountToTen\CLRCountToTen\bin\Debug\CLRCountToTen.dll
+D:\Documenti\BLOG\SpaghettiDBA\SQLConference2014\demo\CLRCountToTen\CLRCountToTen\bin\Debug\CLRCountToTen.pdb
+D:\Documenti\BLOG\SpaghettiDBA\SQLConference2014\demo\CLRCountToTen\CLRCountToTen\obj\Debug\CLRCountToTen.dll
+D:\Documenti\BLOG\SpaghettiDBA\SQLConference2014\demo\CLRCountToTen\CLRCountToTen\obj\Debug\CLRCountToTen.pdb

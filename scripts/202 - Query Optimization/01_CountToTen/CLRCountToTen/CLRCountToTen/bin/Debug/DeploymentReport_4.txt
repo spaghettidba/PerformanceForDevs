@@ -1,0 +1,22 @@
+﻿** Highlights
+     Tables that will be rebuilt
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Drop
+       [CLRCountToTen] (Assembly)
+     Create
+       [CLRCountToTen] (Assembly)
+       [dbo].[CountToMillion] (Procedure)
+
+** Supporting actions
+     Drop
+       [dbo].[CountToTen] (Procedure)
+     Create
+       [dbo].[CountToTen] (Procedure)
